@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Falit Nautiyal
 
-<!--
-**falit25bai10615/falit25bai10615** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am a B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning at VIT Bhopal.
 
-Here are some ideas to get you started:
+## Education
+B.Tech CSE (AIML) 
+2025 Batch
+VIT Bhopal University
+Expected Graduation: 2029
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Artificial Intelligence
+- Machine Learning
+- Python Programming
+- Web Development
+- Problem Solving
+
+## Goals
+I want to learn more about AI, software development, and build real-world projects that solve practical problems.
